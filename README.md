@@ -1,16 +1,71 @@
-# React + Vite
+# Aplikasi Catatan
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi catatan sederhana berbasis **React + Vite**.  
 
-Currently, two official plugins are available:
+## Persyaratan
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Pastikan perangkat kamu sudah terpasang:
 
-## React Compiler
+- **Node.js** versi 18 atau lebih baru (disarankan versi LTS)
+- **npm** (biasanya sudah ikut terpasang bersama Node.js)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Untuk cek versi:
 
-## Expanding the ESLint configuration
+```bash
+node -v
+npm -v
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Cara Install & Menjalankan
+
+Ikuti langkah berikut dari terminal:
+
+1. **Masuk ke folder project**
+
+```bash
+cd aplikasi-catatan
+```
+
+2. **Install semua dependency**
+
+```bash
+npm install
+```
+
+3. **Jalankan aplikasi di mode development**
+
+```bash
+npm run dev
+```
+
+4. **Buka di browser**  
+   Biasanya aplikasi berjalan di:
+   [http://localhost:5173](http://localhost:5173)
+
+## Script yang Tersedia
+
+- `npm run dev` - Menjalankan server development
+- `npm run build` - Build aplikasi untuk production
+- `npm run preview` - Menjalankan hasil build secara lokal
+- `npm run lint` - Menjalankan pengecekan linting
+
+## Build untuk Production
+
+Untuk membuat hasil build:
+
+```bash
+npm run build
+```
+
+Hasil build akan dibuat di folder `dist/`.
+
+## Troubleshooting Singkat
+
+- Jika install gagal, hapus `node_modules` lalu jalankan `npm install` ulang.
+- Jika port `5173` sedang dipakai, Vite biasanya otomatis memilih port lain.
+- Jika ada error versi Node.js, upgrade ke Node.js versi LTS terbaru.
+
+## Teknologi yang Digunakan
+
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
